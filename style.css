@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-card {
+  position: relative;
+  width: 328px;
+  height: 395px;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.blue-header {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 134px;
+  background: #4169e1;
+}
+
+.profile-photo {
+  position: absolute;
+  z-index: 1;
+  top: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 134px;
+  height: 134px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #d9dce3;
+  box-shadow: 0 0 0 2px #4169e1;
+  object-fit: cover;
+object-position: center;
+}
+
+.profile-info {
+  position: absolute;
+  top: 174px;
+  left: 0;
+  width: 100%;
+}
+
+.profile-info h1 {
+  color: #222;
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 700;
+}
+
+.profile-info p {
+  margin-top: 4px;
+  color: #333;
+  font-size: 15px;
+  line-height: 19px;
+}
+
+.social-links {
+  position: absolute;
+  top: 239px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.social-links a {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.social-links a:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+.facebook { background: #4267a9; }
+.twitter { background: #1da1f2; }
+.instagram { background: #e1306c; }
+.youtube { background: #e60000; }
+
+.action-buttons {
+  position: absolute;
+  top: 294px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.action-buttons button {
+  width: 121px;
+  height: 39px;
+  border: 0;
+  border-radius: 22px;
+  background: #4169e1;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.action-buttons button:hover,
+.send-button:hover {
+  background: #3154c5;
+  transform: translateY(-1px);
+}
+
+.action-buttons .subscribed {
+  background: #294da9;
+}
+
+.statistics {
+  position: absolute;
+  top: 356px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+  font-size: 14px;
+}
+
+.statistics div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 14px;
+  line-height: 18px;
+}
+
+.statistics div + div {
+  border-left: 1px solid #ccc;
+}
+
+.statistics i {
+  font-size: 16px;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.message-modal {
+  position: relative;
+  width: min(100%, 360px);
+  padding: 25px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.message-modal h2 {
+  margin-bottom: 8px;
+  color: #222;
+  font-size: 21px;
+}
+
+.message-modal p {
+  margin-bottom: 14px;
+  color: #666;
+  font-size: 14px;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  border: 0;
+  background: transparent;
+  color: #555;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.message-modal textarea {
+  width: 100%;
+  min-height: 105px;
+  resize: vertical;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.send-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px;
+  border: 0;
+  border-radius: 22px;
+  background: #4169e1;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.message-modal .message-status {
+  margin: 10px 0 0;
+  color: #3154c5;
+  line-height: 1.4;
+}
